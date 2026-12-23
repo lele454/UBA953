@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: If you use this code, please cite the article it accompanies.
+title: >-
+  Analysis code for "Inherited lifestyle, acquired toolkit: independent assembly of
+  Opitutales (Verrucomicrobiota)"
+abstract: >-
+  Comparative genomics and taxonomy of the GTDB placeholder family UBA953
+  (Verrucomicrobiota, Opitutales): census, phylogeny, ancestral habitat and
+  ancestral metabolic reconstruction, origin of the glycan-degradation
+  repertoires, and the tests of whether the ancestral biosynthetic pathways are
+  maintained or merely not yet lost.
+type: software
+license: MIT
+authors:
+  - given-names: Leandro
+    family-names: Pio de Sousa
+    affiliation: >-
+      Instituto de Biologia, Universidade Estadual de Campinas (UNICAMP),
+      Campinas, SP, Brazil
+    # orcid: 'https://orcid.org/0000-0000-0000-0000'   <- preencher
+keywords:
+  - Verrucomicrobiota
+  - Opitutales
+  - comparative genomics
+  - ancestral state reconstruction
+  - auxotrophy
+  - gut microbiome
+  - SeqCode
+repository-code: 'https://github.com/lele454/UBA953'
+preferred-citation:
+  type: article
+  title: >-
+    Inherited lifestyle, acquired toolkit: independent assembly of glycan
+    enzymes in three sister gut clades of Opitutales (Verrucomicrobiota)
+  authors:
+    - given-names: Leandro
+      family-names: Pio de Sousa
+  year: 2026
+  # journal: ISME Communications    <- preencher na aceitacao
+  # doi: 10.0000/000000             <- preencher na aceitacao
