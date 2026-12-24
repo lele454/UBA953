@@ -1,10 +1,9 @@
-# Inherited lifestyle, acquired toolkit: independent assembly of glycan enzymes in three sister gut clades of Opitutales (Verrucomicrobiota)
+# Conserved adherence, altered toolkit: a sessile lineage of Opitutales (Verrucomicrobiota) spans both the gut and freshwater environments
 
 Analysis code for a manuscript describing four families and five genera in the order
 Opitutales — built around the GTDB placeholder family UBA953 — together with the
 comparative analysis that accompanies the description.
 
-> **Status:** manuscript in preparation, written in Portuguese and awaiting translation.
 > The code's prose is in English: every docstring, comment and printed message. What stays
 > in Portuguese is listed under "Portuguese that stays" below — it is data, not prose.
 
