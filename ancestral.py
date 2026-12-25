@@ -9,7 +9,7 @@ Three procedures, deliberately independent:
 
   A) COLLAPSED -- each genus becomes a single terminal (present if at least
      half of its genomes carry the module complete), over the fixed ladder
-     (EXT,(Spyradosoma,(Rhamnosisoma,(Sialidosoma,(Tiphysoma,Argosoma))))).
+     (EXT,(Spyradosoma,(Rhamnosisoma,(Sialidosoma,(Tiphysoma,Iasonosoma))))).
      Fast, but it throws away within-genus variation -- and Sialidosoma has
      only one genome.
 
@@ -41,11 +41,11 @@ BASE_PADRAO = os.path.expanduser("~/uba953")
 OUT_PADRAO  = os.path.join(BASE_PADRAO, "20_figuras", "ancestral_modulos.tsv")
 LIMIARES = (100.0, 80.0)
 
-PROP = {"UBA953": "Argosoma", "UBA8828": "Tiphysoma", "CAMFKE01": "Sialidosoma",
+PROP = {"UBA953": "Iasonosoma", "UBA8828": "Tiphysoma", "CAMFKE01": "Sialidosoma",
         "CALNBE01": "Rhamnosisoma", "Spyradosoma": "Spyradosoma"}
-GEN  = ["Spyradosoma", "Rhamnosisoma", "Sialidosoma", "Tiphysoma", "Argosoma"]
+GEN  = ["Spyradosoma", "Rhamnosisoma", "Sialidosoma", "Tiphysoma", "Iasonosoma"]
 ESCADA = ("EXT", ("Spyradosoma", ("Rhamnosisoma",
-          ("Sialidosoma", ("Tiphysoma", "Argosoma")))))
+          ("Sialidosoma", ("Tiphysoma", "Iasonosoma")))))
 
 
 def acha(base, nome):

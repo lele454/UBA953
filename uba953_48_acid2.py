@@ -11,7 +11,7 @@ arginine deiminase, cyclopropane). Missing:
   external matrix           capsular polysaccharide export
 
 The external matrix is already partly measured by PEP-CTERM in scripts 39-42:
-Spyradosoma has 28.2 anchoring proteins per genome against 4.6 in Argosoma.
+Spyradosoma has 28.2 anchoring proteins per genome against 4.6 in Iasonosoma.
 Only the capsular part enters here, which that selection did not cover.
 
 Each KO is reported INDIVIDUALLY in the small groups. Summing a group hides

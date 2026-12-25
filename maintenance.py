@@ -36,7 +36,7 @@ import os, re, sys, glob, math, csv, shutil, argparse, subprocess, collections
 PROJ_PADRAO = os.path.expanduser("~/uba953")
 TRAB_PADRAO = "/var/tmp/uba953_anot"
 OUT_PADRAO  = os.path.join(PROJ_PADRAO, "20_figuras")
-PROP = {"UBA953": "Argosoma", "UBA8828": "Tiphysoma", "CAMFKE01": "Sialidosoma",
+PROP = {"UBA953": "Iasonosoma", "UBA8828": "Tiphysoma", "CAMFKE01": "Sialidosoma",
         "CALNBE01": "Rhamnosisoma", "Spyradosoma": "Spyradosoma"}
 GUT = ("Spyradosoma", "Rhamnosisoma", "Sialidosoma")
 MIN_INTERGENICO = 60      # bp; below this no useful fragment fits
@@ -301,7 +301,7 @@ def custo(accs, cds, ko_de, kos_alvo, censo, fna_tam):
         porclado[r["clado"]].append(r)
     print(f"  {'clado':<14}{'n':>3}{'genes':>8}{'% of CDS':>11}{'% of genome':>13}"
           f"{'genome (Mb)':>13}")
-    for cl in ("Spyradosoma", "Rhamnosisoma", "Sialidosoma", "Tiphysoma", "Argosoma",
+    for cl in ("Spyradosoma", "Rhamnosisoma", "Sialidosoma", "Tiphysoma", "Iasonosoma",
                "outgroup"):
         rs = porclado.get(cl)
         if not rs:
@@ -314,7 +314,7 @@ def custo(accs, cds, ko_de, kos_alvo, censo, fna_tam):
               f"{(mb / 1e6) if mb else 0:>13.2f}")
     gut = [r["pct_bp"] for r in linhas if r["clado"] in GUT and r["pct_bp"]]
     aqu = [r["pct_bp"] for r in linhas
-           if r["clado"] in ("Tiphysoma", "Argosoma") and r["pct_bp"]]
+           if r["clado"] in ("Tiphysoma", "Iasonosoma") and r["pct_bp"]]
     r_ = mw(gut, aqu)
     if r_:
         print(f"\n  % of genome, gut vs aquatic: "
@@ -468,7 +468,7 @@ def codons(accs, cds, ko_de, kos_alvo, censo, fna_de):
     porclado = collections.defaultdict(list)
     for r in linhas:
         porclado[r["clado"]].append(r)
-    for cl in ("Spyradosoma", "Rhamnosisoma", "Sialidosoma", "Tiphysoma", "Argosoma",
+    for cl in ("Spyradosoma", "Rhamnosisoma", "Sialidosoma", "Tiphysoma", "Iasonosoma",
                "outgroup"):
         rs = porclado.get(cl)
         if not rs:

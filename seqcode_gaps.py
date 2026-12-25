@@ -40,7 +40,7 @@ TIPOS = [
     ("GCA_018713755.1", "Spyradosoma merdigallinarum"),
     ("GCA_031269335.1", "Rhamnosisoma termitis"),
     ("GCA_945957395.1", "Sialidosoma piscium"),
-    ("GCA_947479865.1", "Argosoma lacustre"),
+    ("GCA_947479865.1", "Iasonosoma lacustre"),
     ("GCA_030831965.1", "Tiphysoma aestuarii"),
 ]
 # BioSample attribute names that commonly hold coverage

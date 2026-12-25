@@ -17,7 +17,7 @@ TREE  = "/var/tmp/uba953tree/uba953_scg.treefile"
 CENSO = f"{BASE}/02_habitat/censo_por_genoma.tsv"
 SAIDA = f"{BASE}/20_figuras/fig2_dados.tsv"
 ORDEM = ["Spyradosoma", "CALNBE01", "CAMFKE01", "UBA8828", "UBA953"]
-NOVO  = {"UBA953": "Argosoma", "UBA8828": "Tiphysoma"}
+NOVO  = {"UBA953": "Iasonosoma", "UBA8828": "Tiphysoma"}
 
 
 def falha(m):
